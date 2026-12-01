@@ -36,6 +36,9 @@ a { text-decoration: none; color: inherit; }
 .hero-kicker { font-size: 12.5px; letter-spacing: 1.6px; text-transform: uppercase; color: var(--brand); font-weight: 700; margin-bottom: 14px; }
 .hero h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; letter-spacing: -1px; max-width: 760px; margin: 0 auto 14px; }
 .hero-sub { color: var(--muted); font-size: 17px; max-width: 620px; margin: 0 auto; }
+.hero-glossary { margin: 16px auto 0; font-size: 14px; }
+.hero-glossary a { color: var(--accent, #4fd1c5); text-decoration: none; border-bottom: 1px solid currentColor; }
+.hero-glossary a:hover { opacity: .8; }
 
 /* sections */
 .section { padding: 34px 0 8px; }

@@ -10,6 +10,7 @@ window.I18N.en = {
   "hero.kicker": "Independent · Opinionated · Disclosed ownership",
   "hero.title": "Every AI comparison is 3,000 words of nothing. Here's the table.",
   "hero.sub": "Real prices, real weaknesses, real verdicts — so you can close twelve tabs and get back to work.",
+  "hero.glossary": "New to AI terms? Start with the 37-term glossary →",
 
   "cats.title": "Browse by category",
   "cat.chat": "Chat assistants",

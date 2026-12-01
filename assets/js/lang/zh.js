@@ -10,6 +10,7 @@ window.I18N.zh = {
   "hero.kicker": "独立评测 · 敢下结论 · 关系透明",
   "hero.title": "别的 AI 对比写三千字废话，我们直接上表格。",
   "hero.sub": "真实价格、真实缺点、真实结论——看完关掉十几个标签页，该用哪个心里有数。",
+  "hero.glossary": "AI 术语看不懂？先从 37 条词条 glossary 开始 →",
 
   "cats.title": "按场景浏览",
   "cat.chat": "聊天助手",
