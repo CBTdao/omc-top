@@ -143,4 +143,18 @@ window.I18N.en = {
   "how.1": "We pay for every plan with our own money. Nobody has ever seen a draft.",
   "how.2": "Each tool gets at least two weeks of real work — ship deadlines, not demo prompts.",
   "how.3": "Prices re-checked monthly. If a vendor changes something and we miss it, the page says when it was last verified."
+  ,"at.notice": "AITop briefing"
+  ,"at.t1": "Independent reviews · no sponsors accepted"
+  ,"at.t2": "Every paid plan bought with our own money"
+  ,"at.t3": "Prices re-checked monthly"
+  ,"at.t4": "37-term glossary for new readers"
+  ,"at.t5": "Real prices, real weaknesses, real verdicts"
+  ,"at.t6": "Updated weekly by the OMC team"
+  ,"at.fresh": "Verified data · see date on each page"
+  ,"at.r1": "ChatGPT vs Claude vs Gemini"
+  ,"at.r2": "Best AI coding assistants 2026"
+  ,"at.r3": "Independent · opinionated · zero sponsors"
+  ,"at.r4": "Prices verified monthly"
+  ,"at.r5": "37-term AI glossary"
+  ,"at.r6": "Comparisons with a clear verdict"
 };

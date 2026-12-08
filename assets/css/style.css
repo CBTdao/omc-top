@@ -179,3 +179,57 @@ table.cmp { width: 100%; border-collapse: collapse; min-width: 640px; }
   .hero { padding: 44px 0 34px; }
   .cmp td:first-child { width: 110px; }
 }
+
+/* ============================================================
+   AITop atmosphere layer (light editorial theme)
+   Restrained motion for an independent review site: a slim ticker
+   under the header, reading progress, verdict-card entrance,
+   score count-up and a soft footer reel. All copy is translated;
+   motion respects prefers-reduced-motion and print.
+   ============================================================ */
+.ai-topbar {
+  position: relative; z-index: 40; height: 34px; overflow: hidden;
+  background: linear-gradient(90deg, #eeeefc, #f3f0fd, #eeeefc);
+  border-bottom: 1px solid var(--line);
+  display: flex; align-items: center;
+}
+.ai-topbar-tag {
+  flex: 0 0 auto; align-self: stretch; display: inline-flex; align-items: center;
+  padding: 0 14px; font-size: 11px; font-weight: 800; letter-spacing: .06em;
+  color: #fff; background: linear-gradient(135deg, var(--brand), var(--brand-2));
+}
+.ai-topbar-view { flex: 1 1 auto; overflow: hidden; min-width: 0; }
+.ai-topbar-track { display: flex; width: max-content; animation: ai-marquee 40s linear infinite; }
+.ai-topbar:hover .ai-topbar-track { animation-play-state: paused; }
+.ai-topbar-item { display: inline-flex; align-items: center; padding: 0 22px; font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+.ai-topbar-item::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--brand); margin-right: 9px; }
+@keyframes ai-marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+.ai-progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; z-index: 90; background: linear-gradient(90deg, var(--brand), var(--brand-2)); pointer-events: none; transition: width .08s linear; }
+
+.ai-cards-in > .verdict-card, .ai-cards-in > .tool-card, .ai-cards-in > .rank-card, .ai-cards-in > article {
+  opacity: 0; transform: translateY(12px); transition: opacity .5s ease, transform .5s ease;
+}
+.ai-cards-in > .verdict-card.in, .ai-cards-in > .tool-card.in, .ai-cards-in > .rank-card.in, .ai-cards-in > article.in { opacity: 1; transform: none; }
+
+.ai-score { font-variant-numeric: tabular-nums; }
+
+.ai-reel { overflow: hidden; margin: 18px 0 0; padding: 12px 0; border-top: 1px solid var(--line); }
+.ai-reel-track { display: flex; gap: 10px; width: max-content; animation: ai-marquee 34s linear infinite; }
+.ai-reel:hover .ai-reel-track { animation-play-state: paused; }
+.ai-reel-pill { display: inline-flex; padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; background: #fff; font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+.ai-reel-pill b { color: var(--brand); }
+
+.ai-fresh {
+  display: inline-flex; align-items: center; gap: 6px; font-size: 11px; color: var(--muted);
+  padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: #fff;
+}
+.ai-fresh i { width: 6px; height: 6px; border-radius: 50%; background: var(--good); animation: ai-blink 2s ease-in-out infinite; }
+@keyframes ai-blink { 0%,100% { opacity: 1; } 50% { opacity: .25; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-topbar-track, .ai-reel-track, .ai-fresh i { animation: none !important; }
+  .ai-progress { transition: none !important; }
+  .ai-cards-in > .verdict-card, .ai-cards-in > .tool-card, .ai-cards-in > .rank-card, .ai-cards-in > article { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+@media print { .ai-topbar, .ai-progress, .ai-reel, .ai-fresh { display: none !important; } }
